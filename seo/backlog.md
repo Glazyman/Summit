@@ -1,5 +1,6 @@
 # Backlog (highest expected inquiries per hour first)
 
+0. Next (tier 2): sharpen /sell-mechanical-contracting-business.html for "sell a mechanical contracting business" (pos 24) and /sell-plumbing-business.html for "sell a plumbing company/business" (pos 44-64); then tier 3 HVAC valuation.
 1. **OWNER: real founder photo + name** for the HVAC page hero/letter (biggest trust lift; AI engines also cite named experts).
 4. /sell-and-retire.html restyle to match the HVAC page; decide whether it should be canonical for "sell my business and retire".
 5. og:image social card for homepage (1200×630).
