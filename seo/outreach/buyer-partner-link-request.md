@@ -10,4 +10,4 @@ Glad we've been working together on [company / deal flow]. Small ask: if you kee
 
 Thanks,
 Daniel Glazerson
-Founder, Summit Mergers · daniel@summitmergers.com
+Founder, Summit Mergers · info@summitmergers.com

@@ -22,7 +22,7 @@ Reply here or I can grab 5 minutes by phone.
 Thanks,
 Daniel Glazerson
 Founder, Summit Mergers
-daniel@summitmergers.com
+info@summitmergers.com
 
 ## Publishing
 - Page: /buyer-demand-report-[quarter].html. Show the count of respondents, the questions word for word, and the tallies. No made-up percentages, no extrapolation.

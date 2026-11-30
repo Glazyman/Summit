@@ -34,4 +34,4 @@ Your listeners hear a lot from sellers and sell-side brokers. I can give the oth
 
 Happy to send a few episode outlines.
 
-Daniel Glazerson · daniel@summitmergers.com · summitmergers.com
+Daniel Glazerson · info@summitmergers.com · summitmergers.com

@@ -16,4 +16,4 @@ If it's useful for your readers, a short entry: "Summit Mergers: buy-side M&A br
 
 Happy to answer any questions.
 
-Daniel Glazerson · Founder, Summit Mergers · daniel@summitmergers.com
+Daniel Glazerson · Founder, Summit Mergers · info@summitmergers.com

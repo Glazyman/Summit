@@ -18,4 +18,4 @@ Would you co-write a short guide with us on [topic]? You'd be credited as the ex
 Open to a 15-minute call?
 
 Daniel Glazerson
-Founder, Summit Mergers · daniel@summitmergers.com · summitmergers.com
+Founder, Summit Mergers · info@summitmergers.com · summitmergers.com
