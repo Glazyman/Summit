@@ -55,3 +55,4 @@
 2026-11-30 (routine) NEW /sell-roofing-business.html: target "sell my roofing business"; 2132 words, max overlap 9% (fencing). Linked from hub, mechanical + fencing keep-reading, landscaping/Illinois pages.
 2026-11-30 (routine) NEW /sell-landscaping-business.html: target "sell my landscaping business"; 1935 words, max overlap 9% (fencing). Linked from hub, fencing + PE guide keep-reading.
 2026-11-30 (routine) NEW /sell-a-business-in-illinois.html: target "selling a business in Illinois" (+ Illinois HVAC seller queries); 2183 words, max overlap 6%. Sources: tax.illinois.gov rates + CBS-1 instructions, idfpr.illinois.gov roofing, Chicago/Cook bulk sale forms, 86 Ill. Adm. Code 130.110, 820 ILCS 90 (non-compete deliberately not summarized: unverifiable on official site today). Linked from hub, electrical + plumbing keep-reading.
+2026-11-30 (routine) Live confirmed all 5 new pages + /hvac-business-valuation.html (200); IndexNow ping 10 URLs: HTTP 200
