@@ -16,3 +16,4 @@ Next: Texas; California; Pennsylvania; Ohio; Georgia; North Carolina; Michigan; 
 - Only 2 industry + 1 state again; sources found via WebSearch then WebFetch of official pages. Pages generated from a scratch script based on the roofing layout (not kept in repo).
 - Only 3 industries have clear sources fast: next likely restoration (IICRC standards), garage door, pool service.
 - 2026-12-02: NY page built by the scratchpad generator (base = pest control layout; FAQ schema generated from visible details). Garage-door and restoration broker pages cite multiples only as marketing; not used. Next likely: pool service, commercial cleaning, elevator service (check CPSC/OSHA/ASME sources), Texas (comptroller.texas.gov), California (cdtfa/ftb).
+- 2026-12-02 (owner request): do the phrase check in seo/context.md ("Phrase check before every new expansion page") before writing every new page; log the phrases used.

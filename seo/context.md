@@ -29,3 +29,11 @@ NEVER promise a "valuation", "free valuation", "confidential assessment", "what 
 
 Founder (owner-confirmed 2026-11-27): **Daniel Glazerson**, Founder (renamed from Babayov 2026-11-30). Headshot img/daniel-glazerson.jpg; Person schema @id https://summitmergers.com/about.html#daniel-glazerson; section about.html#founder. Every Article's author is this Person, and every guide shows a "By Daniel Glazerson, Founder of Summit Mergers" byline — new guides must do the same. Do NOT invent credentials, years of experience or deal counts for him.
 Google Business Profile: live (category Business broker). Search Console: owner-verified; real data now readable (2026-11-27 baseline ~120 impressions/day, avg position ~60; best page = electrical, pos 17–34).
+
+## Phrase check before every new expansion page (owner-approved 2026-12-02)
+Before writing each industry or state page, check what owners actually type:
+1. Google autocomplete / WebSearch "people also ask" for "sell my [industry] business", "sell a [industry] company", "how much is a [industry] company worth", "[industry] business valuation" (for states: "selling a business in [state]", "sell my business [state]"). Note whether owners say "business" or "company" and pick the URL/title accordingly.
+2. Use 3-5 of those real phrases as H2s/FAQ questions on the page (only where they read naturally and the answer is cited or evidence-based).
+3. Record the phrases in seo/keyword-map.csv for the page.
+4. If the owner has dropped a Keyword Planner export in seo/ (name like keyword-planner-YYYY-MM-DD.md), reorder seo/expansion-queue.md by search volume before choosing the day's pages. Search Console queries with impressions still move an item to the top.
+Note: no direct Keyword Planner access from the routine; volumes come only from owner exports. Never invent volumes.
