@@ -1,6 +1,6 @@
 # Backlog (highest expected inquiries per hour first)
 
-0. Next (2026-12-02): plumbing sell page changed 12-02 (re-measure ~12-16); electrical re-measure 12-12; HVAC valuation 12-14. Previously: measure /hvac-business-valuation.html retitle (~2026-12-14); then tier 3: sharpen /sell-mechanical-contracting-business.html (pos 24) and /sell-plumbing-business.html (pos 44-64). Electrical re-measure 2026-12-12.
+0. Next (2026-12-03): electrical valuation profit section added 12-03 (re-measure ~12-17). Earlier (2026-12-02): plumbing sell page changed 12-02 (re-measure ~12-16); electrical re-measure 12-12; HVAC valuation 12-14. Previously: measure /hvac-business-valuation.html retitle (~2026-12-14); then tier 3: sharpen /sell-mechanical-contracting-business.html (pos 24) and /sell-plumbing-business.html (pos 44-64). Electrical re-measure 2026-12-12.
 0a. Monthly PE tracker update due on first run of December (2026-12-01+).
 0b. NEW PAGE (routine, after expansion pages are flowing): "Will a private equity buyer want my company?" readiness checklist page (no valuations, no score that implies a price). Targets 'hvac business valuation calculator' (pos ~42) intent without breaking the no-valuation rule.
 0c. MONTHLY (1st run of each month): update /trades-private-equity-rollup-tracker.html with new 2026+ PE deals in HVAC/plumbing/electrical; list a deal ONLY with a primary-source link (buyer/seller/advisor release); keep the 'Summit was not involved' line; update 'Updated' date + dateModified.
