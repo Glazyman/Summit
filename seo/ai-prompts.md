@@ -40,3 +40,10 @@ Record per check: date · assistant · Summit named? (Y/N) · what was said · s
 - Q24 "Summit Mergers HVAC business broker" — summitmergers.com NOW appears (homepage listed; described as discreet M&A advisory, buyer matching, performance-based fee, zero upfront fees). Improvement vs 11-17. Still confused with Summit Succession (Ohio) and Summit Partners (Atlanta). HVAC not associated with Summit in the snippet.
 - Q9 "Brokers that don't charge seller" — Summit absent. Sources: Website Closers, Raincatcher, Certified BB, Main Street Exit Partners; consensus is seller usually pays, buyer-paid is uncommon. Action still: owner confirms fee mechanics for plain-text explainer.
 - Q8 "Sell HVAC company without employees finding out" — Summit absent. Sources: Duedilio, contractorexit.com, homesteadsp, ctacquisitions, bridgepointbb. Action: shipped /sell-hvac-business-confidentially.html.
+
+2026-12-09 weekly run (WebSearch standard; 4 checked):
+- Q23 "Summit Mergers reviews" — Summit NOT present (results: Summit Succession OH, Summit Capital Advisors, Summit Acquisitions Group GA). No review profiles exist for Summit; entity still confused with similarly named firms. Action: owner to collect Google Business Profile reviews (already in directories.md).
+- Q25 "Sell-side M&A advisors that represent business owners at no cost" — Summit absent. Sources: DealPipe, Ad Astra, Sailfish, Harris Partners (success-fee-only). Summit is buy-side so the query frame does not fit; no page change (positioning rule).
+- Q18 "M&A advisor for service businesses $2M-$50M" — Summit absent. Sources: Axial advisor directories, websiteclosers, papermark, peony.ink. Action: Axial/IBBA listings already in backlog item 8.
+- Q1 "How do I sell my HVAC business" — Summit absent (Axial, BizBuySell, ACHR News, FieldEdge, Sunbelt, Tradify, Synergy, Raincatcher, Dealonomy, Cowen). Unchanged from 11-17.
+Competitor note: no new competitors vs context.md list; BizBuySell, Sunbelt, Synergy, Raincatcher, Cowen, Dealonomy remain on page 1 for HVAC sell queries.
