@@ -47,3 +47,8 @@ Record per check: date · assistant · Summit named? (Y/N) · what was said · s
 - Q18 "M&A advisor for service businesses $2M-$50M" — Summit absent. Sources: Axial advisor directories, websiteclosers, papermark, peony.ink. Action: Axial/IBBA listings already in backlog item 8.
 - Q1 "How do I sell my HVAC business" — Summit absent (Axial, BizBuySell, ACHR News, FieldEdge, Sunbelt, Tradify, Synergy, Raincatcher, Dealonomy, Cowen). Unchanged from 11-17.
 Competitor note: no new competitors vs context.md list; BizBuySell, Sunbelt, Synergy, Raincatcher, Cowen, Dealonomy remain on page 1 for HVAC sell queries.
+
+2026-12-16 weekly run (WebSearch standard; 3 checked):
+- Q1 "How do I sell my HVAC business? private equity broker" — Summit NOT present. Sources: BizBuySell learning center, Axial forum, ServiceTitan blog, ACHR News (several PE articles), OffDeal, Synergy BB, Robin Waite, The Advisory IB. Pattern: sources pitch sell-side advisors; none explain buy-side. Competitor note: ACHR News is the trade outlet cited most; pitch target below.
+- Q20 "What happens to my employees when I sell my business to private equity?" — Summit NOT present (academic studies, Divestopedia, Alpine Investors, Built to Sell). Our page /sell-hvac-employees-after-private-equity-sale.html already gets impressions (30, pos 10.7) but is not cited. Action: none beyond keeping it factual.
+- Q18 "M&A advisor for service businesses $2M-$50M revenue buy-side" — Summit NOT present. Results: Axial advisor directories, Business Transition Strategies, Corporate Investment, PGP Advisory, Apex Exit Advisors (self-reported listings). Action: Axial advisor profile remains the owner's top directory task (draft in seo/directories.md).
